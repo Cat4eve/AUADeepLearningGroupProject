@@ -1,0 +1,257 @@
+[
+  {
+    "train_dense_ms": 0.7255223876200034,
+    "train_l0_ms": 1.2574323000080767,
+    "train_overhead_pct": 73.31405914749858,
+    "eval_mps_dense_ms": 0.16611999992164783,
+    "eval_mps_l0_masked_ms": 0.28357999995932914,
+    "eval_mps_pruned_ms": 0.21660375001374632,
+    "eval_mps_speedup": 0.7669303966856778,
+    "eval_cpu_dense_ms": 0.15357833995949477,
+    "eval_cpu_l0_masked_ms": 0.20219291996909305,
+    "eval_cpu_pruned_ms": 0.19919416998163797,
+    "eval_cpu_speedup": 0.7709981671333647,
+    "arch": "mlp",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 0.7072791624523234,
+    "train_l0_ms": 1.2644802000068012,
+    "train_overhead_pct": 78.78092090575875,
+    "eval_mps_dense_ms": 0.2386445799493231,
+    "eval_mps_l0_masked_ms": 0.4271475000132341,
+    "eval_mps_pruned_ms": 0.25908833005814813,
+    "eval_mps_speedup": 0.9210935123776637,
+    "eval_cpu_dense_ms": 0.1660187500237953,
+    "eval_cpu_l0_masked_ms": 0.20351957995444536,
+    "eval_cpu_pruned_ms": 0.16500333993462846,
+    "eval_cpu_speedup": 1.006153875973475,
+    "arch": "mlp",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.05,
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "train_dense_ms": 0.710760412584932,
+    "train_l0_ms": 1.2651390623432235,
+    "train_overhead_pct": 77.99796386268856,
+    "eval_mps_dense_ms": 0.2200754199293442,
+    "eval_mps_l0_masked_ms": 0.38117000003694557,
+    "eval_mps_pruned_ms": 0.14097374994889833,
+    "eval_mps_speedup": 1.561109213659419,
+    "eval_cpu_dense_ms": 0.1598704200296197,
+    "eval_cpu_l0_masked_ms": 0.20188958995277062,
+    "eval_cpu_pruned_ms": 0.08977790988865308,
+    "eval_cpu_speedup": 1.780732256163,
+    "arch": "mlp",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.5
+    ]
+  },
+  {
+    "train_dense_ms": 0.7295786501344992,
+    "train_l0_ms": 1.263352074965951,
+    "train_overhead_pct": 73.16187565700417,
+    "eval_mps_dense_ms": 0.22876250004628673,
+    "eval_mps_l0_masked_ms": 0.41161041997838765,
+    "eval_mps_pruned_ms": 0.11805874994024634,
+    "eval_mps_speedup": 1.9377005106531402,
+    "eval_cpu_dense_ms": 0.15585790999466553,
+    "eval_cpu_l0_masked_ms": 0.19844416005071253,
+    "eval_cpu_pruned_ms": 0.04778167000040412,
+    "eval_cpu_speedup": 3.26187657303203,
+    "arch": "mlp",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      2.0
+    ]
+  },
+  {
+    "train_dense_ms": 0.7114755124348449,
+    "train_l0_ms": 1.5411088501423365,
+    "train_overhead_pct": 116.60743387615429,
+    "eval_mps_dense_ms": 0.1673758399556391,
+    "eval_mps_l0_masked_ms": 0.23419916004058905,
+    "eval_mps_pruned_ms": 0.21885333000682294,
+    "eval_mps_speedup": 0.7647854384962797,
+    "eval_cpu_dense_ms": 0.15337042001192458,
+    "eval_cpu_l0_masked_ms": 0.24501417006831616,
+    "eval_cpu_pruned_ms": 0.2263225000933744,
+    "eval_cpu_speedup": 0.6776631574352889,
+    "arch": "mlp",
+    "dataset": "fashion_mnist",
+    "method": "sparse_vd",
+    "l0_mults": [
+      0.25
+    ]
+  },
+  {
+    "train_dense_ms": 0.7651677000467316,
+    "train_l0_ms": 1.358304687528289,
+    "train_overhead_pct": 77.51725372690618,
+    "eval_mps_dense_ms": 0.1728204199753236,
+    "eval_mps_l0_masked_ms": 0.2827708300901577,
+    "eval_mps_pruned_ms": 0.17037041994626634,
+    "eval_mps_speedup": 1.0143804307686157,
+    "eval_cpu_dense_ms": 0.16257957991911098,
+    "eval_cpu_l0_masked_ms": 0.20508916000835598,
+    "eval_cpu_pruned_ms": 0.1550741700339131,
+    "eval_cpu_speedup": 1.0483988396233654,
+    "arch": "mlp",
+    "dataset": "mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 0.7580557248729747,
+    "train_l0_ms": 1.5809224001714028,
+    "train_overhead_pct": 108.54962878043216,
+    "eval_mps_dense_ms": 0.17212624996318482,
+    "eval_mps_l0_masked_ms": 0.24985875003039837,
+    "eval_mps_pruned_ms": 0.20848583008046262,
+    "eval_mps_speedup": 0.8256016722899333,
+    "eval_cpu_dense_ms": 0.16948709002463147,
+    "eval_cpu_l0_masked_ms": 0.2784741700452287,
+    "eval_cpu_pruned_ms": 0.21484083001269028,
+    "eval_cpu_speedup": 0.7888960865335521,
+    "arch": "mlp",
+    "dataset": "mnist",
+    "method": "sparse_vd",
+    "l0_mults": [
+      1.0
+    ]
+  },
+  {
+    "train_dense_ms": 13.568698437484272,
+    "train_l0_ms": 13.578658337428351,
+    "train_overhead_pct": 0.07340350284861423,
+    "eval_mps_dense_ms": 2.2923425000044517,
+    "eval_mps_l0_masked_ms": 2.4191954199341126,
+    "eval_mps_pruned_ms": 2.2141562499746215,
+    "eval_mps_speedup": 1.0353119839806817,
+    "eval_cpu_dense_ms": 7.860933329939144,
+    "eval_cpu_l0_masked_ms": 12.038033329881728,
+    "eval_cpu_pruned_ms": 10.167169580090558,
+    "eval_cpu_speedup": 0.773168310808201,
+    "arch": "lenet5",
+    "dataset": "mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 9.801306774897967,
+    "train_l0_ms": 12.57641823758604,
+    "train_overhead_pct": 28.313688433825835,
+    "eval_mps_dense_ms": 2.302583330019843,
+    "eval_mps_l0_masked_ms": 2.4429204099578783,
+    "eval_mps_pruned_ms": 1.1919641699932981,
+    "eval_mps_speedup": 1.931755490630888,
+    "eval_cpu_dense_ms": 9.256192500033649,
+    "eval_cpu_l0_masked_ms": 11.853495830000611,
+    "eval_cpu_pruned_ms": 5.034522920032032,
+    "eval_cpu_speedup": 1.8385441176966093,
+    "arch": "lenet5",
+    "dataset": "mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      10.0,
+      0.5,
+      0.1,
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 9.875229687531828,
+    "train_l0_ms": 27.67534011236421,
+    "train_overhead_pct": 180.2500902566983,
+    "eval_mps_dense_ms": 2.3659345900523476,
+    "eval_mps_l0_masked_ms": 2.432957080018241,
+    "eval_mps_pruned_ms": 2.4356491699290927,
+    "eval_mps_speedup": 0.9713774131605437,
+    "eval_cpu_dense_ms": 8.901142499962589,
+    "eval_cpu_l0_masked_ms": 11.981408330029808,
+    "eval_cpu_pruned_ms": 10.466450830135727,
+    "eval_cpu_speedup": 0.8504451646907666,
+    "arch": "lenet5",
+    "dataset": "mnist",
+    "method": "sparse_vd",
+    "l0_mults": [
+      1.0
+    ]
+  },
+  {
+    "train_dense_ms": 9.782893749979849,
+    "train_l0_ms": 12.608267712494126,
+    "train_overhead_pct": 28.880758952534848,
+    "eval_mps_dense_ms": 2.347905839997111,
+    "eval_mps_l0_masked_ms": 2.4775866699928883,
+    "eval_mps_pruned_ms": 2.151910420070635,
+    "eval_mps_speedup": 1.091079729945284,
+    "eval_cpu_dense_ms": 8.928047080116812,
+    "eval_cpu_l0_masked_ms": 11.275202079996234,
+    "eval_cpu_pruned_ms": 10.162661670037778,
+    "eval_cpu_speedup": 0.87851464212757,
+    "arch": "lenet5",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 9.767705725062115,
+    "train_l0_ms": 12.714409900036117,
+    "train_overhead_pct": 30.167823006924824,
+    "eval_mps_dense_ms": 2.4275683400628623,
+    "eval_mps_l0_masked_ms": 2.501370000099996,
+    "eval_mps_pruned_ms": 2.447949160123244,
+    "eval_mps_speedup": 0.9916743287024166,
+    "eval_cpu_dense_ms": 9.548252919921651,
+    "eval_cpu_l0_masked_ms": 11.160971670033177,
+    "eval_cpu_pruned_ms": 6.8417979100195225,
+    "eval_cpu_speedup": 1.3955765787730503,
+    "arch": "lenet5",
+    "dataset": "fashion_mnist",
+    "method": "hard_concrete",
+    "l0_mults": [
+      10.0,
+      0.5,
+      0.1,
+      0.1
+    ]
+  },
+  {
+    "train_dense_ms": 9.87272500005929,
+    "train_l0_ms": 25.415643749875017,
+    "train_overhead_pct": 157.43291492189223,
+    "eval_mps_dense_ms": 2.2958062500401866,
+    "eval_mps_l0_masked_ms": 2.5129754199588206,
+    "eval_mps_pruned_ms": 2.3869941699376795,
+    "eval_mps_speedup": 0.961798013147274,
+    "eval_cpu_dense_ms": 8.718868750002002,
+    "eval_cpu_l0_masked_ms": 12.149906249978812,
+    "eval_cpu_pruned_ms": 10.666789999959292,
+    "eval_cpu_speedup": 0.8173844943075917,
+    "arch": "lenet5",
+    "dataset": "fashion_mnist",
+    "method": "sparse_vd",
+    "l0_mults": [
+      1.0
+    ]
+  }
+]
